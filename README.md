@@ -125,6 +125,8 @@ A simple way to read the two repositories:
 The Router can move faster as a product wedge.
 The Execution Layer defines what the host must support for the roadmap to fully land.
 
+Repository link: [OpenClaw Router](https://github.com/sparrowzhou/OpenClawRouter)
+
 ## Current Documents
 
 - `README.md` — English overview
